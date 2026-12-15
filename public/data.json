@@ -3,7 +3,14 @@
     "name": "Perttu Lähteenlahti",
     "description": "Practical guides on React Native, web development, mobile app subscriptions, and lessons from shipping production apps on iOS and Android.",
     "url": "https://perttu.dev/articles",
-    "tags": ["React Native", "Web Development", "Mobile development", "iOS", "Android", "Expo"]
+    "tags": [
+      "React Native",
+      "Web Development",
+      "Mobile development",
+      "iOS",
+      "Android",
+      "Expo"
+    ]
   },
   {
     "name": "Jon C. Phillips",
@@ -91,7 +98,16 @@
     "name": "PlanTheFlow",
     "description": "Writing about leading dev teams without becoming a manager: context switching, effective team process, and protecting time for actual coding.",
     "url": "https://plantheflow.com/",
-    "tags": ["Leadership", "AI", "Productivity", "Project Management", "Tech", "Agile", "Effective Team", "Focus"]
+    "tags": [
+      "Leadership",
+      "AI",
+      "Productivity",
+      "Project Management",
+      "Tech",
+      "Agile",
+      "Effective Team",
+      "Focus"
+    ]
   },
   {
     "name": "Websites USA",
@@ -218,25 +234,6 @@
       "GitHub",
       "Learn Git and GitHub",
       "Learn Programming"
-    ]
-  },
-  {
-    "name": "Robiul H.",
-    "description": "RoBlog, your go-to destination for all things related to technology, JavaScript, Node.js, and web development.",
-    "url": "https://robiul.dev/",
-    "tags": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Web Development",
-      "React",
-      "Node.js",
-      "Git",
-      "Full Stack",
-      "Open Source",
-      "community",
-      "Frontend",
-      "Backend"
     ]
   },
   {
@@ -645,7 +642,7 @@
   {
     "name": "Estee Tey's Tech Blog",
     "description": "Refine your thinking, designing and development processes. Learn about concepts from a value-driven perspective. Focused on app development, developer productivity & open source technologies.",
-    "url": "https://blog.esteetey.dev",
+    "url": "https://www.esteetey.dev/blog",
     "tags": [
       "HTML",
       "CSS",
@@ -724,22 +721,6 @@
     "description": "Hey There, I'm Reda BELHAJ a fourth year Computer Science Student at the International University of Rabat. Welcome to my corner of the internet. I'm glad you're here!",
     "url": "https://unencrypted.vercel.app/",
     "tags": ["Computer Science", "Networking", "Tailwind CSS", "Next.js"]
-  },
-  {
-    "name": "Yannick Mougin",
-    "description": "Just a dev enthusiast who enjoys building user-engaging apps and sharing them through step-by-step tutorials.",
-    "url": "https://code-with-yannick.com",
-    "tags": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "React",
-      "React Native",
-      "Expo",
-      "GraphQL",
-      "Node.js",
-      "Clean Code"
-    ]
   },
   {
     "name": "Saleh Mubashar",
@@ -868,23 +849,6 @@
       "Go",
       "C#",
       "Penetration Testing"
-    ]
-  },
-  {
-    "name": "Darek Kay",
-    "description": "Hello, I’m a front-end developer and an accessibility advocate. I love sharing what I know through my blog, teaching and speaking at conferences.",
-    "url": "https://darekkay.com/blog",
-    "tags": [
-      "Web Development",
-      "JavaScript",
-      "TypeScript",
-      "HTML",
-      "CSS",
-      "React",
-      "Frontend",
-      "Node.js",
-      "Git",
-      "Productivity"
     ]
   },
   {
@@ -1447,12 +1411,6 @@
     "tags": ["AWS", "Certification", "Cloud", "Infrastructure", "Python"]
   },
   {
-    "name": "Work Remote",
-    "description": "Discover 'Work Remote', where the brightest talent meets groundbreaking opportunities.",
-    "url": "https://workremote.cc/blog/",
-    "tags": ["Remote Work", "Web Development", "JavaScript", "CSS", "WordPress"]
-  },
-  {
     "name": "Ayush Pawar",
     "description": "Sharing my Computer Science Learnings through easy tutorial Blogs on Hashnode",
     "url": "https://cswithiyush.hashnode.dev/",
@@ -1529,7 +1487,15 @@
     "name": "Nelson Figueroa",
     "description": "Personal site of Nelson Figueroa -- Software Engineer",
     "url": "https://nelson.cloud",
-    "tags": ["Blog", "Technology", "Cybersecurity", "DevOps", "Infrastructure", "Cloud", "Software"]
+    "tags": [
+      "Blog",
+      "Technology",
+      "Cybersecurity",
+      "DevOps",
+      "Infrastructure",
+      "Cloud",
+      "Software"
+    ]
   },
   {
     "name": "Alexander Lichter",
@@ -2266,15 +2232,10 @@
     ]
   },
   {
-	  "name": "mkiesel",
-	  "description": "Manu's personal, mostly infosec-related blog",
-	  "url": "https://mkiesel.ch",
-	  "tags": [
-		  "infosec",
-		  "cybersec",
-		  "it-security",
-		  "hacking"
-	  ]
+    "name": "mkiesel",
+    "description": "Manu's personal, mostly infosec-related blog",
+    "url": "https://mkiesel.ch",
+    "tags": ["infosec", "cybersec", "it-security", "hacking"]
   },
    {
     "name": "Eugene Lazutkin",
@@ -2622,7 +2583,7 @@
   {
     "name": "Filipe Oliveira",
     "description": "codeperf.io: Blog empowering developers with tools and how-to to make software faster.",
-    "url": "https://codeperf.io",
+    "url": "https://blog.codeperf.io/",
     "tags": [
       "Performance",
       "Observability",
@@ -2721,12 +2682,6 @@
     ]
   },
   {
-    "name": "Preston Lamb",
-    "description": "Full Stack developer, focusing on Angular and Node",
-    "url": "https://www.prestonlamb.com/blog/",
-    "tags": ["Angular", "JavaScript", "Node.js", "Nest.js", "Web Development"]
-  },
-  {
     "name": "Priya Pareek",
     "description": "Used to write about TechSavvy",
     "url": "https://techsavvypriya.wordpress.com/",
@@ -2780,7 +2735,7 @@
   {
     "name": "Sachin Chaurasiya",
     "description": "Software Engineer, Freelancer, Open-Source Contributor, Technical Blogger",
-    "url": "https://blog.sachinchaurasiya.dev/",
+    "url": "https://sachinchaurasiya.dev/blog",
     "tags": [
       "Sachin",
       "React",
@@ -2819,7 +2774,15 @@
     "name": "Vanilla",
     "description": "My little corner of the internet to yap about anything and everything (mostly tech though).",
     "url": "https://vanilla.sh/blog/",
-    "tags": ["Frontend", "Backend", "Software Development", "Selfhosting", "Computer Science", "Software Engineering", "Opinion"]
+    "tags": [
+      "Frontend",
+      "Backend",
+      "Software Development",
+      "Selfhosting",
+      "Computer Science",
+      "Software Engineering",
+      "Opinion"
+    ]
   },
   {
     "name": "Brainboard",

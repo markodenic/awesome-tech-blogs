@@ -35,7 +35,6 @@
 - [Afobaje](https://afobaje.hashnode.dev): front end reactjs developer and technical writer
 - [Oliver J. Scholten PhD](https://ojscholten.com): Weekly newsletter covering the lessons, challenges, and useful tools while building a business after leaving the corporate world.
 - [Harshit Raj](https://medium.com/@Harshit_Raj_14): Unlocking Tomorrow's Tech Today: Exploring the Digital Frontier
-- [Robiul H.](https://robiul.dev/): RoBlog, your go-to destination for all things related to technology, JavaScript, Node.js, and web development.
 - [Coder Spirit](https://blog.coderspirit.xyz): Deep-dive articles on Algorithms, Programming, and Software Engineering
 - [Tim Mouskhelichvili](https://timmousk.com/blog/): Hello 👋! I am Tim Mouskhelichvili, a Freelance Developer & Consultant from Montreal 🇨🇦. I write about Front-End Development.
 - [wweb.dev](https://wweb.dev/blog/): A blog with weekly updates, resources, articles and useful code generators.
@@ -67,13 +66,12 @@
 - [Tech Sheet](https://techsheet.vercel.app/): Techsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single page.
 - [Ashish Patel](https://worldsofashishpatel.com/blogs): A space enthusiast software engineer, building amazing user interfaces, websites, web apps and APIs primarily using react, JamStack and express as key technologies.
 - [Mohamad Fadhil](https://fadhil-blog.dev): T-shaped engineer, DevOps enthusiast
-- [Estee Tey's Tech Blog](https://blog.esteetey.dev): Refine your thinking, designing and development processes. Learn about concepts from a value-driven perspective. Focused on app development, developer productivity & open source technologies.
+- [Estee Tey's Tech Blog](https://www.esteetey.dev/blog): Refine your thinking, designing and development processes. Learn about concepts from a value-driven perspective. Focused on app development, developer productivity & open source technologies.
 - [Manish Prasad](https://techinsights.manisuec.com): Founding Team Member | 👨🏻‍💻 Developer | ✍️ Blogger
 - [Siddhartha D](https://techwithsidz.hashnode.dev/): I write about interesting devops solution for cloud infrastructure. Most of the tutorials will be focused on Python Automation, DevOps and SRE concepts | 👨🏻‍💻 Developer | ✍️ Blogger
 - [Shivashish Yadav](https://shiva.hashnode.dev/): 👋 Hello world! My 'name' is Shivashish. I'm a passionate Technical Writer and a Software Engineer. I write beginner-friendly programming tutorials, theory, opinions and publish research articles on Blockchain and Cryptocurrency and various web development and SEO tips to help newbies get started.
 - [joeeey](https://joeeey.com/blog/): From backups to security, read the guides and tips you need to stay ahead - including tech insights on Android, Docker, Linux, virtualization, and more.
 - [UnEncrypted](https://unencrypted.vercel.app/): Hey There, I'm Reda BELHAJ a fourth year Computer Science Student at the International University of Rabat. Welcome to my corner of the internet. I'm glad you're here!
-- [Yannick Mougin](https://code-with-yannick.com): Just a dev enthusiast who enjoys building user-engaging apps and sharing them through step-by-step tutorials.
 - [Saleh Mubashar](https://salehmubashar.com/blog): Articles on web development and web design
 - [Mohammad Humayun Khan](https://damianarado.medium.com/): I am a Computer Engineering Student from India. I love Software Development, Cybersecurity and Cloud Computing.
 - [Priyanshu Kumawat](https://kumarsonsoff.hashnode.dev): A Wev Developer | Content Creator | Tech Blogger. Talks about Web Development, Open Source, JavaScript and Developer Resources.
@@ -83,7 +81,6 @@
 - [Sagar Paul](https://sagarpaul.netlify.app): Fullstack developer. Self-taught.
 - [Bob Fornal](https://dev.to/rfornal): Senior Frontend Developer, focused on writing about anything that takes me more than a few minutes to accomplish,
 - [alp1n3](https://alp1n3.dev/blog/): Security Consultant, focused on web application penetration testing and source code review.
-- [Darek Kay](https://darekkay.com/blog): Hello, I’m a front-end developer and an accessibility advocate. I love sharing what I know through my blog, teaching and speaking at conferences.
 - [Andrew Shell](https://andrewshell.org/essays/): A software developer, writer, and community builder passionate about open-source technology and collaboration.
 - [Rishi Mohan](https://rishimohan.me/blog): Writing on Next.js, React, Tailwind and building apps using these.
 - [Shravan Kumar](https://ohmyscript.com/): Software Engineer | Bibliophilic | Generalizing Specialist | Curious Creature | I, sometimes write blog
@@ -125,7 +122,6 @@
 - [Kyle Platt](https://kyleplatt.com): Senior Software Engineer, Multi Startup Founder, Building Projects in Public
 - [Sunil Sandhu](https://sunilsandhu.com/): Software Developer, Founder of In Plain English
 - [Danny Steenman](https://towardsthecloud.com/): I’m an AWS Cloud Consultant who likes to build things in the Cloud. I write about my learnings on this Blog and on 'twitter'.
-- [Work Remote](https://workremote.cc/blog/): Discover 'Work Remote', where the brightest talent meets groundbreaking opportunities.
 - [Ayush Pawar](https://cswithiyush.hashnode.dev/): Sharing my Computer Science Learnings through easy tutorial Blogs on Hashnode
 - [Jiri Tichy](https://www.codeac.io/blog/): I’m helping companies fight technical debt and deliver better software faster. Our automated tool Codeac.io covers our back as well.
 - [Phil McParlane](https://4dayweek.io/blog): Helping Software Developers get a job with a 4 day working week
@@ -206,19 +202,18 @@
 - [Sakun Pushpitha](https://sakunpushpitha.hashnode.dev): Web development resources, tutorials, tips and tricks for developers.
 - [Sarah Drasner](https://sarah.dev/writing): The author of SVG Animations from O’Reilly and a staff writer for CSS-Tricks.
 - [Sven Hofmann](https://hofmannsven.com/blog): Thoughts, resources, and hacks for developers.
-- [Filipe Oliveira](https://codeperf.io): codeperf.io: Blog empowering developers with tools and how-to to make software faster.
+- [Filipe Oliveira](https://blog.codeperf.io/): codeperf.io: Blog empowering developers with tools and how-to to make software faster.
 - [Maria Ehsan](https://medium.com/@maria.ehsan63): I'm a Database Engineer, a women in Tech. I work on large scale databases that runs millions of transactions every second, consists of very large multi-terabyte, multi-million rows of data.
 - [Bart Zalewski](https://bartzalewski.com/blog/?ref=tech-blogs.dev): Full-Stack Developer. I helped hundreds of thousands of people around the world with programming.
 - [Omar Elhawary](https://omarelhawary.me/blog): Software developer and linux enthusiast interested in user/dev experience, software architecture, design systems, statically typed languages and functional programming.
 - [Ravgeet Dhillon](https://www.ravgeet.in/blog/): Full Stack Developer and Technical Content Writer
 - [Bisrategebriel Fisseha](https://bisrate22.medium.com/): Software Engineer| Graphic Designer | Tech Entrepreneur | Cofounder at Kuraztech
-- [Preston Lamb](https://www.prestonlamb.com/blog/): Full Stack developer, focusing on Angular and Node
 - [Priya Pareek](https://techsavvypriya.wordpress.com/): Used to write about TechSavvy
 - [bitExpert Blog](https://blog.bitexpert.de/blog): This blog combines topics that are important to us, our news and informative tutorials around technology and software.
 - [Renan Moura](https://renanmf.com/): Posts for anyone looking to go deeper into Python and find practical ways to apply it in the fields of Web Development, Data Science and Machine Learning.
 - [Vishunbhotla V D V Bharadwaj](https://bharadwaj.hashnode.dev/): A Computer Science Engineer who loves Blogging and Sharing Content
 - [Alex Lakatos](https://alexlakatos.com/): Reformed JavaScript person. Tech Lead by day, Developer Avocado 🥑 by night.
-- [Sachin Chaurasiya](https://blog.sachinchaurasiya.dev/): Software Engineer, Freelancer, Open-Source Contributor, Technical Blogger
+- [Sachin Chaurasiya](https://sachinchaurasiya.dev/blog): Software Engineer, Freelancer, Open-Source Contributor, Technical Blogger
 - [Bogdan Alexandru Militaru](https://whyboobo.com/): I write about programming, devops and my startup journey. | Software Engineer
 - [Vanilla](https://vanilla.sh/blog/): My little corner of the internet to yap about anything and everything (mostly tech though).
 - [Brainboard](https://www.brainboard.co): Writing about everything related to the Cloud | powered by Cloud architects
